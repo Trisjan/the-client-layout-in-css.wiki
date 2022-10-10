@@ -1,3 +1,4 @@
+# Uitleg
 Om mijn schetsen te kunnen realiseren in code heb ik in de css gebruik gemaakt van de volgende properties:
 * `grid-template-columns` hiermee kan je aangeven hoeveel kolommen er moeten komen op je site.
 * `grid-template-rows` met deze property kan je aangeven hoeveel kolommen je wilt op je site.
@@ -5,6 +6,7 @@ Om mijn schetsen te kunnen realiseren in code heb ik in de css gebruik gemaakt v
 * `grid-template-areas` hiermee kan je met namen aangeven wat waar moet komen in welke cell in de grid. Deze namen pas je later toe in de selector van een HTML element.
 * `grid-area` deze gebruik je in de HTML element waarvan je deze in een bepaalde area van de grid wilt hebben. Hier moet je dan de naam van de area benoemen die jij hebt aangewezen in de `grid-template-areas` property.
 
+# Voorbeeld
 Voorbeeld van hoe ik dit heb toegepast in mijn eigen code:
 * Basic layout 1
 
