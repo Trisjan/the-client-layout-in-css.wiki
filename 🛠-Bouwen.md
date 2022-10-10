@@ -9,6 +9,7 @@ Voorbeeld van hoe ik dit heb toegepast in mijn eigen code:
 * Basic layout 1
 
 Hier maak ik een grid en geef ik een letter aan elke cell die ik aan een bepaalde element wil toepassen.
+
       body {
         display: grid;
         grid-template-columns: 1fr 1fr 1fr 1fr;
