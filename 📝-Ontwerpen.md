@@ -24,26 +24,26 @@ Rows: 4
 Columns: 4
 Rows: 6
 
-*Basic layout 6
+* Basic layout 6
 Columns: 5
 Rows: 3
 
-*Basic layout 7
+* Basic layout 7
 Columns: 3
 Rows: 6
 
-*Basic layout 8
+* Basic layout 8
 Columns: 3
 Rows: 3
 
-*Basic layout 9
+* Basic layout 9
 Columns: 4
 Rows: 5
 
-*Advanced layout 1
+* Advanced layout 1
 Columns: 4
 Rows: 4
 
-*Advanced layout 2
+* Advanced layout 2
 Columns: 1
 Rows: 5
